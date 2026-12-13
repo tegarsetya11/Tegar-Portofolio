@@ -1656,6 +1656,27 @@ export default function Home() {
             </div>
           </div>
 
+          {/* 8. SOLIDARITAS 31 */}
+          <div className="timeline-item">
+            <div className="timeline-dot"/>
+            <div className="timeline-card">
+              <div className="timeline-badge-row">
+                <span className="timeline-period">2026 · Kegiatan</span>
+                <span className="timeline-cat-pill pill-penegak">Pramuka Penegak</span>
+              </div>
+              <div className="timeline-body-flex">
+                <img src="/assets/logo-solidaritas-31.png" alt="Logo SOLIDARITAS 31" className="timeline-activity-logo" />
+                <div className="timeline-text-wrap">
+                  <div className="timeline-title">SOLIDARITAS 31</div>
+                  <div className="timeline-org">Kwarcab Demak · Pramuka Penegak</div>
+                  <div className="timeline-desc">
+                    Mengikuti kegiatan kepanduan yang mempererat solidaritas, kebersamaan, dan kerja sama antarpeserta.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
         </div>
       </section>
 
