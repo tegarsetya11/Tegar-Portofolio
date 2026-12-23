@@ -1614,7 +1614,32 @@ export default function Home() {
             </div>
           </div>
 
-          {/* 6. SOLIDARITAS 25 */}
+          {/* 6. KISC JOTA-JOTI 2025 */}
+          <div className="timeline-item">
+            <div className="timeline-dot"/>
+            <div className="timeline-card">
+              <div className="timeline-badge-row">
+                <span className="timeline-period">7–11 Mei 2025 · Kegiatan</span>
+                <span className="timeline-cat-pill pill-penegak">Pramuka Penegak</span>
+              </div>
+              <div className="timeline-body-flex">
+                <img src="/assets/logo-kisc-jota-joti-2025.png" alt="Logo KISC JOTA-JOTI 2025" className="timeline-activity-logo" />
+                <div className="timeline-text-wrap">
+                  <div className="timeline-title">KISC JOTA-JOTI 2025</div>
+                  <div className="timeline-org">
+                    <a href="https://www.kisc.ch/" target="_blank" rel="noreferrer">Kandersteg International Scout Centre (KISC)</a>
+                    {' '}· Swiss
+                  </div>
+                  <div className="timeline-desc">
+                    Edisi khusus JOTA-JOTI virtual oleh KISC di Swiss, menghubungkan lebih dari 2.200 Pramuka/Pandu global.
+                    <strong>International Friendship:</strong> Jejaring lintas negara, pertukaran budaya, dan tantangan/lencana berbasis SDG.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          {/* 7. SOLIDARITAS 25 */}
           <div className="timeline-item">
             <div className="timeline-dot"/>
             <div className="timeline-card">
@@ -1625,7 +1650,7 @@ export default function Home() {
               <div className="timeline-body-flex">
                 <img src="/assets/logo-solidaritas-25.png" alt="Logo SOLIDARITAS 25 Kwarcab Demak" className="timeline-activity-logo" />
                 <div className="timeline-text-wrap">
-                  <div className="timeline-title">SOLIDARITAS 25 — Kwarcab Demak</div>
+                  <div className="timeline-title">SOLIDARITAS 25</div>
                   <div className="timeline-org">Kwarcab Demak · Pramuka Penegak</div>
                   <div className="timeline-desc">
                     Mengikuti kegiatan Pramuka yang mempererat solidaritas, kebersamaan, dan kerja sama antarpeserta.
@@ -1635,7 +1660,7 @@ export default function Home() {
             </div>
           </div>
 
-          {/* 7. JOTA-JOTI 2025 */}
+          {/* 8. JOTA-JOTI 2025 */}
           <div className="timeline-item">
             <div className="timeline-dot"/>
             <div className="timeline-card">
@@ -1656,7 +1681,7 @@ export default function Home() {
             </div>
           </div>
 
-          {/* 8. SOLIDARITAS 31 */}
+          {/* 9. SOLIDARITAS 31 */}
           <div className="timeline-item">
             <div className="timeline-dot"/>
             <div className="timeline-card">
